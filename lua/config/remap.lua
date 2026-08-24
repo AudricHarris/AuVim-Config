@@ -25,6 +25,7 @@ vim.keymap.set({ "n", "v" }, "<leader>d", '"_d', { desc = "Delete to Void Regist
 local telescope = require("telescope.builtin")
 vim.keymap.set("n", "<leader>ff", telescope.find_files, { desc = "Find Files" })
 vim.keymap.set("n", "<leader>fg", telescope.live_grep, { desc = "Live Grep" })
+vim.keymap.set("n", "<leader>fs", telescope.lsp_document_symbols, { desc = "Find symbols" })
 
 -- Debugger (nvim-dap & dapui)
 vim.keymap.set("n", "<leader>db", function() require("dap").toggle_breakpoint() end, { desc = "Toggle Breakpoint" })
