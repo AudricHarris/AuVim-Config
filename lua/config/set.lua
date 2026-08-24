@@ -27,5 +27,14 @@ vim.opt.termguicolors = true
 -- fast update time
 vim.opt.updatetime = 50
 
+vim.opt.list = true
+
+-- Configure spaces to show as dots and tabs to show with a tab/arrow symbol
+vim.opt.listchars = {
+	space = "·",
+	tab = "⇥ ",
+	trail = "·",
+}
+
 -- replace all occurrences of current word
 vim.keymap.set("n", "<leader>s", [[:%s/\<<C-r><C-w>\>/<C-r><C-w>/gI<Left><Left><Left>]])
